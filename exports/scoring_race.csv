@@ -19131,6 +19131,8 @@ season_key,season_type,game_date,player_name,player_slug,team,team_icon,team_col
 2026-2027,regular,2026-11-19,Nick Tsalis,nick-tsalis,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,1,0,1
 2026-2027,regular,2026-11-19,Stefan Saragosa,stefan-saragosa,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,5,8,13
 2026-2027,regular,2026-11-19,Alex Lupke,alex-lupke,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,6,12,18
+2026-2027,regular,2026-11-19,Paul Mercuriano,paul-mercuriano,Blues,https://ormrhl.com/wp-content/uploads/2026/09/Blues-128x128.png,#6B7684,1,3,4
+2026-2027,regular,2026-11-19,Chris Kameka,chris-kameka,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,14,9,23
 2026-2027,regular,2026-11-19,Steve Gertsakis,steve-gertsakis,Kings,https://ormrhl.com/wp-content/uploads/2025/09/kingsfin-128x128.png,#9620EC,0,0,0
 2026-2027,regular,2026-11-19,Deno Bergamin,deno-bergamin,Kings,https://ormrhl.com/wp-content/uploads/2025/09/kingsfin-128x128.png,#9620EC,0,9,9
 2026-2027,regular,2026-11-19,Jason Todd,jason-todd,Kings,https://ormrhl.com/wp-content/uploads/2025/09/kingsfin-128x128.png,#9620EC,3,8,11
@@ -19247,7 +19249,7 @@ season_key,season_type,game_date,player_name,player_slug,team,team_icon,team_col
 2026-2027,regular,2026-11-23,Carter Harrison,carter-harrison,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,9,2,11
 2026-2027,regular,2026-11-23,Luke Rybuck,luke-rybuck,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,8,18,26
 2026-2027,regular,2026-11-23,Ethan DaSilva,ethan-dasilva,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,14,12,26
-2026-2027,regular,2026-11-23,Chris Kameka,chris-kameka,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,13,10,23
+2026-2027,regular,2026-11-23,Chris Kameka,chris-kameka,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,14,10,24
 2026-2027,regular,2026-11-23,Nick Simone,nick-simone,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,8,8,16
 2026-2027,regular,2026-11-23,Anthony Ventrella,anthony-ventrella,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,12,18,30
 2026-2027,regular,2026-11-23,Nick Romasco,nick-romasco,Wolves,https://ormrhl.com/wp-content/uploads/2026/09/wolves2-128x128.png,#6B7684,0,0,0
@@ -19272,7 +19274,9 @@ season_key,season_type,game_date,player_name,player_slug,team,team_icon,team_col
 2026-2027,regular,2026-11-23,Vince Valvala,vince-valvala,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,3,6,9
 2026-2027,regular,2026-11-23,Matt Charles,matt-charles,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,8,10,18
 2026-2027,regular,2026-11-23,Jonathon De Luca,jonathon-de-luca,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,2,16,18
-2026-2027,regular,2026-11-23,Alex Lupke,alex-lupke,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,7,13,20
+2026-2027,regular,2026-11-23,Alex Lupke,alex-lupke,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,7,15,22
+2026-2027,regular,2026-11-23,Michael Longato,michael-longato,Wolves,https://ormrhl.com/wp-content/uploads/2026/09/wolves2-128x128.png,#6B7684,17,10,27
+2026-2027,regular,2026-11-23,Chris Kameka,chris-kameka,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,15,10,25
 2026-2027,regular,2026-11-26,Mark Mitchell,mark-mitchell,Wolves,https://ormrhl.com/wp-content/uploads/2026/09/wolves2-128x128.png,#6B7684,0,5,5
 2026-2027,regular,2026-11-26,James Mitchell,james-mitchell,Wolves,https://ormrhl.com/wp-content/uploads/2026/09/wolves2-128x128.png,#6B7684,8,22,30
 2026-2027,regular,2026-11-26,Chris Poleto,chris-poleto,Wolves,https://ormrhl.com/wp-content/uploads/2026/09/wolves2-128x128.png,#6B7684,26,16,42
@@ -19341,7 +19345,7 @@ season_key,season_type,game_date,player_name,player_slug,team,team_icon,team_col
 2026-2027,regular,2026-11-26,Nick Simone,nick-simone,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,8,9,17
 2026-2027,regular,2026-11-26,Adam De Roos,adam-de-roos,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,1,4,5
 2026-2027,regular,2026-11-26,John Ventrella,john-ventrella,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,1,15,16
-2026-2027,regular,2026-11-26,Chris Kameka,chris-kameka,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,13,11,24
+2026-2027,regular,2026-11-26,Chris Kameka,chris-kameka,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,15,11,26
 2026-2027,regular,2026-11-26,Carter Harrison,carter-harrison,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,9,2,11
 2026-2027,regular,2026-11-26,Joey Scarano,joey-scarano,Eagles,https://ormrhl.com/wp-content/uploads/2021/11/Eagles_logo-128x128.png,#020302,0,0,0
 2026-2027,regular,2026-11-26,Connor Swales,connor-swales,Leafs,https://ormrhl.com/wp-content/uploads/2025/09/leafsfin-128x128.png,#99afff,3,12,15
